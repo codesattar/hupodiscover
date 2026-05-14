@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hupo Discover - Digital Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        /* Custom Styles */
+        .hero-section {
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .services-section h2 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .service-card {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .login-form {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .social-links a {
+            margin: 0 10px;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50%;
+            padding: 15px;
+            font-size: 24px;
+            z-index: 1000;
+        }
+
+        .whatsapp-btn:hover {
+            text-decoration: none;
+            background-color: #20c354;
+        }
+        .cart-icon {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 50%;
+            padding: 10px;
+            font-size: 20px;
+            z-index: 1000;
+            cursor: pointer;
+        }
+
+        .cart-icon:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="Hupo Discover.jpg" alt="Hupo Discover Logo" width="40" class="me-2"> Hupo Discover
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+                </ul>
+                <form class="d-flex ms-3">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Welcome to Hupo Discover</h1>
+            <p>Your One-Stop Solution for All Digital Services</p>
+            <a href="#services" class="btn btn-primary btn-lg">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <h2 class="text-center">Our Digital Services</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="web-development.jpg" class="card-img-top" alt="Web Development">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Web Development</h5>
+                            <p class="card-text">Creating responsive websites tailored to your needs.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="seo.jpg" class="card-img-top" alt="SEO">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Search Engine Optimization</h5>
+                            <p class="card-text">Improve your search engine rankings.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="social-media.jpg" class="card-img-top" alt="Social Media Marketing">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Social Media Marketing</h5>
+                            <p class="card-text">Grow your audience on social platforms.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="graphic-design.jpg" class="card-img-top" alt="Graphic Design">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Graphic Design</h5>
+                            <p class="card-text">Crafting stunning visuals for your brand.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="content-writing.jpg" class="card-img-top" alt="Content Writing">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Content Writing</h5>
+                            <p class="card-text">Engaging content that speaks to your audience.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="app-development.jpg" class="card-img-top" alt="App Development">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">App Development</h5>
+                            <p class="card-text">Building user-friendly mobile applications.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="google-ads.jpg" class="card-img-top" alt="Google Ads">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Google Ads</h5>
+                            <p class="card-text">Effective advertising to reach your target audience.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="facebook-ads.jpg" class="card-img-top" alt="Facebook Ads">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Facebook Ads</h5>
+                            <p class="card-text">Engage customers through targeted Facebook campaigns.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="ai-content-generation.jpg" class="card-img-top" alt="AI Content Generation">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">AI Content Generation</h5>
+                            <p class="card-text">Generate high-quality content using AI technology.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card shadow">
+                        <img src="ai-image-generation.jpg" class="card-img-top" alt="AI Image Generation">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">AI Image Generation</h5>
+                            <p class="card-text">Create stunning visuals with AI tools.</p>
+                            <p class="card-price">$5</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Slider Section -->
+    <section id="trending" class="py-5">
+        <div class="container">
+            <h2 class="text-center">Trending Services</h2>
+            <div id="trendingCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="digital-marketing.jpg" class="card-img-top" alt="Digital Marketing">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Digital Marketing</h5>
+                                        <p class="card-text">Maximize your online presence.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="video-production.jpg" class="card-img-top" alt="Video Production">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Video Production</h5>
+                                        <p class="card-text">Create compelling video content.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="email-marketing.jpg" class="card-img-top" alt="Email Marketing">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Email Marketing</h5>
+                                        <p class="card-text">Engage customers with targeted emails.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="ecommerce.jpg" class="card-img-top" alt="E-commerce Solutions">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">E-commerce Solutions</h5>
+                                        <p class="card-text">Launch your online store with ease.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="cloud-services.jpg" class="card-img-top" alt="Cloud Services">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Cloud Services</h5>
+                                        <p class="card-text">Secure and scalable cloud solutions.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card service-card shadow">
+                                    <img src="cyber-security.jpg" class="card-img-top" alt="Cyber Security">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Cyber Security</h5>
+                                        <p class="card-text">Protect your business from threats.</p>
+                                        <p class="card-price">$5</p>
+                                        <button class="btn btn-primary">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#trendingCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#trendingCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center">About Us</h2>
+            <p class="text-center">At Hupo Discover, we are dedicated to providing top-notch digital services that cater to your business needs. Our team of experts is here to help you navigate the digital landscape and achieve your goals.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5">
+        <div class="container">
+            <h2 class="text-center">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What services do you offer?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            We offer a variety of digital services including web development, SEO, social media marketing, and more.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How can I contact you?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            You can contact us through the contact form or reach us via our social media channels.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center">Get in Touch</h2>
+            <div class="text-center">
+                <a href="https://www.linkedin.com/in/codingsattar/" class="btn btn-primary me-2"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a href="https://www.instagram.com/sattarmarketer/" class="btn btn-danger me-2"><i class="bi bi-instagram"></i> Instagram</a>
+                <a href="https://www.facebook.com/sattarmarketer1" class="btn btn-primary"><i class="bi bi-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </section>
+
+ <!-- Login Section -->
+ <section id="login" class="py-5">
+    <div class="container">
+        <h2 class="text-center">Login</h2>
+        <form class="login-form" onsubmit="return handleLogin(event)">
+            <div class="mb-3">
+                <label for="username" class="form-label">Username</label>
+                <input type="text" class="form-control" id="username" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Hupo Discover. Developed by Abdul Sattar.</p>
+            <div class="social-links">
+                <a href="#about">About Us</a> |
+                <a href="#contact">Contact Us</a> |
+                <a href="#faq">FAQ</a> |
+                <a href="#privacy">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+     <!-- WhatsApp Button -->
+     <a href="https://wa.me/923046585559" class="whatsapp-btn">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+    <!-- Shopping Cart Icon -->
+    <div class="cart-icon">
+        <i class="bi bi-cart"></i>
+    </div>
+    <!-- Bootstrap JS -->
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+
+</html>
